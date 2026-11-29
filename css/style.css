@@ -48,3 +48,48 @@ padding:8px;
     flex-direction:column;
     gap:16px;
 }
+.dashboard{
+    overflow:hidden;
+}
+.topbar{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+}
+.topbar h1{
+    font-size:20px;
+}
+.topbar-meta{
+    font-size:12px;
+    color:var(--muted);
+    display:flex;
+    gap:16px;
+}
+.kpi-list,
+.main-panel,
+.rank-panel,
+.table-panel{
+    min-height:0;
+}
+.kpi-card{
+    flex:1;
+    border:1px dashed rgba(0,212,255,0.35);
+    border-radius:6px;
+    padding:10px 12px;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+}
+.chart-box{
+    flex:1;
+    border:1px dashed rgba(0,212,255,0.35);
+    border-radius:6px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    color:var(--muted);
+    font-size:13px;
+}
+.table-panel{
+    overflow:auto;
+}
