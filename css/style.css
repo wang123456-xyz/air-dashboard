@@ -291,3 +291,31 @@ th{
 #trend-chart{
     flex:1;
 }
+.topbar{
+    border:none;
+    border-bottom:1px solid var(--line);
+    padding:0 4px;
+}
+.kpi-card,
+.rank-panel,
+.table-panel,
+.chart-box{
+    background:var(--panel);
+    border:1px soild var(--line);
+    border-radius:6px;
+}
+.chart-box{
+    border:1px dashed rgba(0,212,255,0.28);
+}
+.rank-panel h2,
+.table-panel h2{
+    font-size:13px;
+    letter-spacing:0.5px;
+}
+.main-panel{
+    min-width:0;
+}
+body{
+    font-size:14px;
+    -wedkit-font-smoothing:antialiased;
+}
