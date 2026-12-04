@@ -319,3 +319,6 @@ body{
     font-size:14px;
     -wedkit-font-smoothing:antialiased;
 }
+.kpi-card .kpi-value{
+    color:var(--accent);
+}
