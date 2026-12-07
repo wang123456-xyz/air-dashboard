@@ -11,29 +11,29 @@
     <header class="topbar">
       <h1>绵阳市空气质量监测可视化大屏</h1>
       <div class="topbar-meta">
-        <span>2026-11-27</span>
-        <span>数据来源：绵阳市生态管理局</span>
+        <span>2026-12-07 20:00</span>
+        <span>数据来源:中国环境监测总站(aqicn.org)</span>
       </div>
     </header>
-    <section class="kpi-card">
+    <section class="kpi-list">
       <div class="kpi-card">
         <span class="kpi-label">全市平均AQI</span>
-        <strong class="kpi-value">125</strong>
-         <span class="kpi-sub">轻度污染</span>
+        <strong class="kpi-value">22</strong>
+         <span class="kpi-sub">优</span>
       </div>
       <div class="kpi-card">
          <span class="kpi-label">PM2.5均值</span>
-        <strong class="kpi-value">92</strong>
+        <strong class="kpi-value">7</strong>
          <span class="kpi-sub">ug/m^3</span>
       </div>
       <div class="kpi-card">
          <span class="kpi-label">PM10均值</span>
-        <strong class="kpi-value">148</strong>
+        <strong class="kpi-value">22</strong>
          <span class="kpi-sub">ug/m^3</span>
       </div>
       <div class="kpi-card">
          <span class="kpi-label">O<sub>3</sub>8h均值</span>
-        <strong class="kpi-value">86</strong>
+        <strong class="kpi-value">63</strong>
          <span class="kpi-sub">ug/m^3</span>
       </div>
     </section>
@@ -42,31 +42,31 @@
      <div class="chart-box" id="trend-chart">图表位:24小时AQI趋势</div>
     </section>
     <aside class="rank-panel">
-      <h2>站点AQI排行</h2>
+      <h2>污染物分指数排行</h2>
       <ol class="rank-list">
-        <li><span class=rank-name>涪城站</span><span class="rank-bar"></span><span class="rank-value">168</span></li>
-        <li><span class=rank-name>三台站</span><span class="rank-bar"></span><span class="rank-value">154</span></li>
-        <li><span class=rank-name>游仙站</span><span class="rank-bar"></span><span class="rank-value">132</span></li>
-        <li><span class=rank-name>江油站</span><span class="rank-bar"></span><span class="rank-value">112</span></li>
-        <li><span class=rank-name>高新站</span><span class="rank-bar"></span><span class="rank-value">96</span></li>
-        <li><span class=rank-name>安州站</span><span class="rank-bar"></span><span class="rank-value">87</span></li>
+       <li><span class="rank-name">O₃</span><span class="rank-bar"></span><span class="rank-value">32</span></li>
+       <li><span class="rank-name">NO₂</span><span class="rank-bar"></span><span class="rank-value">24</span></li>
+       <li><span class="rank-name">PM10</span><span class="rank-bar"></span><span class="rank-value">22</span></li>
+       <li><span class="rank-name">PM2.5</span><span class="rank-bar"></span><span class="rank-value">10</span></li>
+       <li><span class="rank-name">SO₂</span><span class="rank-bar"></span><span class="rank-value">9</span></li>
+       <li><span class="rank-name">CO</span><span class="rank-bar"></span><span class="rank-value">——</span></li>
       </ol>
     </aside>
     <section class="table-panel">
-      <h2>监测站点明细</h2>
+      <h2>污染物明细</h2>
       <table>
         <thead>
           <tr>
-            <th>站点</th><th>AQI</th><th>PM2.5</th><th>PM10</th><th>首要污染物</th><th>等级</th>
+            <th>污染物</th><th>浓度</th><th>单位</th><th>分指数</th><th>等级</th><th>说明</th>
           </tr>
         </thead>
         <tbody>
-          <tr><td>涪城站</td><td>168</td><td>126</td><td>182</td><td>PM2.5</td><td>中度污染</td></tr>
-          <tr><td>三台站</td><td>154</td><td>112</td><td>166</td><td>PM2.5</td><td>中度污染</td></tr>
-          <tr><td>游仙站</td><td>132</td><td>98</td><td>151</td><td>PM2.5</td><td>轻度污染</td></tr>
-          <tr><td>江油站</td><td>112</td><td>84</td><td>139</td><td>PM10</td><td>轻度污染</td></tr>
-          <tr><td>高新站</td><td>96</td><td>68</td><td>122</td><td>PM10</td><td>良</td></tr>
-          <tr><td>安州站</td><td>87</td><td>61</td><td>114</td><td>PM10</td><td>良</td></tr>
+        <tr><td>PM2.5</td><td>7</td><td>μg/m³</td><td>10</td><td>优</td><td>细颗粒物</td></tr>
+        <tr><td>PM10</td><td>22</td><td>μg/m³</td><td>22</td><td>优</td><td>可吸入颗粒物</td></tr>
+        <tr><td>O3</td><td>63</td><td>μg/m³</td><td>32</td><td>优</td><td>臭氧</td></tr>
+        <tr><td>NO2</td><td>19</td><td>μg/m³</td><td>24</td><td>优</td><td>二氧化氮</td></tr>
+        <tr><td>SO2</td><td>9</td><td>μg/m³</td><td>9</td><td>优</td><td>二氧化硫</td></tr>
+        <tr><td>CO</td><td>0</td><td>mg/m³</td><td>——</td><td>——</td><td>低于检出线或未上报</td></tr>
         </tbody>
       </table>
     </section>
