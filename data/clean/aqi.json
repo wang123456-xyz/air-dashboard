@@ -1,0 +1,16 @@
+{
+  "city": "绵阳市涪城区",
+  "capture_time": "2026-12-07 19:00",
+  "source": "华为天气 App(数据源自中国环境监测总站)",
+  "aqi": 22,
+  "quality": "优",
+  "primary_pollutant": "无",
+  "pollutants": [
+    { "name": "PM2.5", "concentration": 7,  "unit": "μg/m³", "sub_index": 10,   "grade": "优", "note": "细颗粒物" },
+    { "name": "PM10",  "concentration": 22, "unit": "μg/m³", "sub_index": 22,   "grade": "优", "note": "可吸入颗粒物" },
+    { "name": "O₃",    "concentration": 63, "unit": "μg/m³", "sub_index": 32,   "grade": "优", "note": "臭氧 8 小时滑动均值" },
+    { "name": "NO₂",   "concentration": 19, "unit": "μg/m³", "sub_index": 24,   "grade": "优", "note": "二氧化氮" },
+    { "name": "SO₂",   "concentration": 9,  "unit": "μg/m³", "sub_index": 9,    "grade": "优", "note": "二氧化硫" },
+    { "name": "CO",    "concentration": 0,  "unit": "mg/m³", "sub_index": null, "grade": null, "note": "低于检出限或未上报" }
+  ]
+}
