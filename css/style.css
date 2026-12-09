@@ -322,3 +322,4 @@ body{
 .kpi-card .kpi-value{
     color:var(--accent);
 }
+.rank-list li:last-child .rank-bar::after{width: 0;}
